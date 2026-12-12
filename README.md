@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ConsumerGuard AI
 
 An assistant for Indian consumer complaints. Describe a dispute in plain language and get a structured explanation of your options, with the legal passages it was based on.
@@ -212,3 +213,7 @@ The website loads nothing from other servers. It uses React, React Router, react
 - Logging out clears the session cookie but does not revoke the token before its 24-hour expiry.
 - One server process is assumed.
 - An unsent draft is kept only in the current browser tab.
+=======
+# ConsumerGuard-AI
+ConsumerGuard AI is an AI-powered consumer rights assistant that uses RAG, ChromaDB, and Gemini to help users understand Indian consumer protection laws, analyse complaints, find relevant legal information, and explore possible solutions through an interactive platform.
+>>>>>>> 946ff6592edd8dce6462025d4955e4fc405a4f1d
