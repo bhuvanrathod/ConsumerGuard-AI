@@ -1,0 +1,261 @@
+﻿SUPPLEMENTARY REFERENCE DOCUMENT
+==================================
+Document Title : Consumer Commission Complaint Filing Procedure
+                 District Commission, State Commission, and National Commission
+Prepared for   : ConsumerGuard AI Knowledge Base
+Source Type    : Supplementary TXT reference (NOT an official government document)
+Based On       : Consumer Protection Act, 2019 (Act No. 35 of 2019)
+                   Sections 34â€“36, 47â€“50, 58â€“61, 69, 71, 72
+                 Consumer Protection (Consumer Commission Procedure) Regulations, 2020
+                   Notification F. No. A-105/CCPR/NCDRC/2020, dated 24 July 2020
+                 e-Jagriti portal: https://e-jagriti.gov.in/
+                 Department of Consumer Affairs: https://consumeraffairs.gov.in/
+Official Bodies: National Consumer Disputes Redressal Commission (NCDRC)
+                 State Consumer Disputes Redressal Commissions
+                 District Consumer Disputes Redressal Commissions
+Date Prepared  : 2026-11-18
+
+DISCLAIMER
+----------
+This document is a structured reference summary prepared to assist the RAG
+knowledge base. It is NOT an official government document. All procedural
+information is derived from the Consumer Protection Act, 2019 and the Consumer
+Protection (Consumer Commission Procedure) Regulations, 2020. Users must
+consult the official text for complete and authoritative provisions and must
+verify court fees, pecuniary limits, and procedural rules against current
+official sources before filing. This document does not constitute legal advice.
+
+==================================
+PART 1 â€” THREE TIERS OF CONSUMER COMMISSIONS
+==================================
+
+India has a three-tier quasi-judicial system for consumer dispute resolution
+under Chapter IV of the Consumer Protection Act, 2019.
+
+Tier 1 â€” District Consumer Disputes Redressal Commission (District Commission)
+  Source: Section 34, Consumer Protection Act, 2019
+  Jurisdiction: Complaints where the value of goods or services paid and the
+                compensation claimed does not exceed Rs 50 lakh.
+  Where to file: In the district where the opposite party (seller/trader)
+                 resides, carries on business, or where the cause of action arose.
+
+Tier 2 â€” State Consumer Disputes Redressal Commission (State Commission)
+  Source: Section 47, Consumer Protection Act, 2019
+  Jurisdiction: Complaints where the value of goods or services paid and the
+                compensation claimed exceeds Rs 50 lakh but does not exceed Rs 2 crore.
+  Also handles: Appeals from District Commission orders.
+
+Tier 3 â€” National Consumer Disputes Redressal Commission (National Commission / NCDRC)
+  Source: Section 58, Consumer Protection Act, 2019
+  Jurisdiction: Complaints where the value of goods or services paid and the
+                compensation claimed exceeds Rs 2 crore.
+  Also handles: Appeals from State Commission orders.
+  Website: https://ncdrc.nic.in/
+
+==================================
+PART 2 â€” LIMITATION PERIOD
+==================================
+
+Source: Section 69, Consumer Protection Act, 2019
+
+A complaint must be filed within two years from the date on which the cause
+of action arose. This means within two years of:
+- The date the defective goods were purchased, or
+- The date the deficiency in service occurred, or
+- The date the unfair trade practice was first noticed.
+
+If the complaint is filed after two years, the Commission may admit it if the
+complainant provides sufficient cause for the delay. The Commission must record
+its reasons for condoning delay in writing.
+
+==================================
+PART 3 â€” WHO CAN FILE A COMPLAINT
+==================================
+
+Source: Section 35, Consumer Protection Act, 2019
+
+The following persons may file a complaint before a Consumer Commission:
+(a) A consumer.
+(b) Any voluntary consumer association registered under any law.
+(c) The Central Government or any State Government.
+(d) The Central Authority (CCPA).
+(e) One or more consumers on behalf of numerous consumers having the same
+    interest (class action complaint).
+
+==================================
+PART 4 â€” WHAT CAN BE COMPLAINED ABOUT
+==================================
+
+Source: Section 2(6), Consumer Protection Act, 2019 â€” Definition of "complaint"
+
+A complaint may be made for:
+(a) An unfair contract or unfair trade practice adopted by a trader or service provider.
+(b) Goods bought or agreed to be bought which suffer from one or more defects.
+(c) Services hired or availed which are deficient in any respect.
+(d) A trader or service provider charging a price in excess of the price fixed
+    by law, displayed on goods, or agreed between parties.
+(e) Goods or services that are hazardous to life and safety.
+(f) A claim for product liability â€” harm caused by a defective product or
+    deficient service.
+
+==================================
+PART 5 â€” DOCUMENTS REQUIRED FOR FILING
+==================================
+
+Source: Consumer Protection (Consumer Commission Procedure) Regulations, 2020,
+        Regulation 7
+
+The following documents are typically required when filing a complaint:
+
+1. Complaint form (available on e-Jagriti or the Commission office)
+2. Identity proof of the complainant (Aadhaar, passport, voter ID, etc.)
+3. Invoice or bill of purchase showing the transaction date and amount paid
+4. Description of the defect or deficiency in detail
+5. Proof of communication with the opposite party:
+   - Written complaint sent to the trader or company
+   - Company's response or lack of response
+6. Warranty card or warranty certificate (for warranty complaints)
+7. Photographs showing the defect, damage, or non-conforming product
+8. Order confirmation and delivery receipts (for e-commerce complaints)
+9. Screenshots of the product listing or advertisement if misleading ad is alleged
+10. Affidavit in support of the complaint (required for most commissions)
+11. Court fee (demand draft or online payment â€” see Part 6 below)
+12. Set of copies for the opposite party (the commission serves notice)
+
+==================================
+PART 6 â€” COURT FEES
+==================================
+
+Source: Consumer Protection Act, 2019 and Consumer Commission Procedure
+        Regulations, 2020. Fees are subject to revision â€” always verify
+        current fees at the relevant Commission before filing.
+
+District Commission (up to Rs 50 lakh):
+  - Up to Rs 5 lakh claim       : No fee (free filing)
+  - Rs 5 lakh to Rs 10 lakh    : Rs 200
+  - Rs 10 lakh to Rs 20 lakh   : Rs 400
+  - Rs 20 lakh to Rs 50 lakh   : Rs 1,000
+
+State Commission (Rs 50 lakh to Rs 2 crore):
+  - Rs 50 lakh to Rs 1 crore   : Rs 2,500
+  - Rs 1 crore to Rs 2 crore   : Rs 4,000
+
+National Commission (above Rs 2 crore):
+  - Rs 2 crore to Rs 4 crore   : Rs 5,000
+  - Above Rs 4 crore           : Rs 7,500
+
+IMPORTANT: Fee amounts above are from the Consumer Protection (Consumer
+Commission Procedure) Regulations, 2020. Always verify current applicable fees
+at https://e-jagriti.gov.in/ or the relevant Commission before filing, as fees
+may be revised by regulation.
+
+==================================
+PART 7 â€” HOW TO FILE â€” STEP BY STEP
+==================================
+
+Option A: Online filing via e-Jagriti (recommended)
+
+  e-Jagriti is the official online filing portal for consumer commissions.
+  Website: https://e-jagriti.gov.in/
+  Managed by: NIC (National Informatics Centre) for the Department of Consumer Affairs
+
+  Steps:
+  1. Visit https://e-jagriti.gov.in/ and create an account.
+  2. Select the appropriate Commission (District/State/National).
+  3. Fill in the complaint form online â€” complainant details, opposite party
+     details, facts of the case, relief sought.
+  4. Upload all required documents (PDF format).
+  5. Pay the court fee online.
+  6. Submit. You will receive a complaint number.
+
+Option B: Physical filing at the Commission office
+
+  1. Obtain the complaint form from the Commission office or download it.
+  2. Prepare the complaint in writing, stating all material facts.
+  3. Attach all supporting documents and affidavit.
+  4. Pay the court fee by demand draft or as directed by the Commission.
+  5. Submit the complaint and copies to the Commission counter.
+  6. Obtain an acknowledgement with the complaint number.
+
+==================================
+PART 8 â€” PROCEDURE AFTER FILING
+==================================
+
+Source: Sections 36â€“43, Consumer Protection Act, 2019
+
+Step 1 â€” Admission: The Commission examines the complaint and admits or rejects
+  it. If rejected, reasons are given in writing.
+
+Step 2 â€” Notice to Opposite Party: If admitted, the Commission sends a notice
+  to the opposite party (seller, trader, company) asking them to respond
+  within 30 days (extendable to 45 days for sufficient cause).
+
+Step 3 â€” Mediation (optional): The Commission may refer the parties to
+  mediation under Section 37. If resolved through mediation, the settlement
+  is recorded and the complaint is disposed of.
+
+Step 4 â€” Hearing: If not resolved through mediation, the Commission hears the
+  complaint. Each party may present their case and evidence.
+
+Step 5 â€” Order: The Commission passes its order, which may include:
+  - Directing removal of the defect in goods.
+  - Replacement of goods.
+  - Return of price paid.
+  - Payment of compensation for loss or injury.
+  - Removal of deficiency in service.
+  - Discontinuance of unfair trade practice.
+
+Step 6 â€” Non-compliance: If an order is not complied with, the complainant
+  may file an execution petition. Non-compliance is punishable with
+  imprisonment and/or fine (Section 72).
+
+==================================
+PART 9 â€” APPEALS
+==================================
+
+Source: Sections 41, 51, 67, Consumer Protection Act, 2019
+
+Appeal from District Commission â†’ State Commission
+  Time limit: 45 days from the date of the District Commission order.
+  Pre-deposit: 50% of the amount ordered or Rs 25,000 (whichever is less)
+               must be deposited before an appeal is admitted.
+
+Appeal from State Commission â†’ National Commission (NCDRC)
+  Time limit: 30 days from the date of the State Commission order.
+  Pre-deposit: 50% of the amount ordered or Rs 35,000 (whichever is less).
+
+Appeal from National Commission â†’ Supreme Court of India
+  Time limit: 30 days from the date of the National Commission order.
+  Governed by the Supreme Court's own rules and procedures.
+
+==================================
+PART 10 â€” ESCALATION PATH SUMMARY
+==================================
+
+Recommended step-by-step escalation for a consumer grievance:
+
+Step 1 â€” Written complaint to the seller or service provider
+  Always start here. Send a written complaint by email or registered post.
+  Give the company a reasonable time to respond (7â€“15 days).
+
+Step 2 â€” National Consumer Helpline (NCH)
+  Call 1915 or file online at https://consumerhelpline.gov.in/
+  NCH attempts mediated resolution without formal litigation.
+
+Step 3 â€” Consumer Commission (formal legal route)
+  File before the appropriate tier based on claim value:
+  - District Commission : claim up to Rs 50 lakh
+  - State Commission    : claim Rs 50 lakh to Rs 2 crore
+  - National Commission : claim above Rs 2 crore
+  Online filing at https://e-jagriti.gov.in/
+
+Step 4 â€” CCPA (for systemic issues or misleading advertisements)
+  File at https://ccpa.gov.in/ if the issue involves a misleading
+  advertisement or an unfair trade practice affecting many consumers.
+
+Step 5 â€” Sector-specific regulator (if applicable)
+  - Banking        : RBI Banking Ombudsman
+  - Insurance      : IRDAI Bima Bharosa
+  - Telecom        : TRAI / Appellate Authority
+  - Airlines       : DGCA
+

@@ -1,0 +1,643 @@
+{
+  "_manifest_meta": {
+    "description": "Approved source allowlist for ConsumerGuard AI knowledge base. Only URLs listed here may be fetched by fetch_sources.py. Do not add URLs without verifying they are official government sources.",
+    "created": "2026-11-18",
+    "last_updated": "2026-12-12",
+    "maintained_by": "Project developer",
+    "governing_principle": "Only official Indian government sources. No third-party legal databases. No invented provisions.",
+    "verification_policy": "Every pdf_url must be independently checked in a browser before fetch_sources.py is run. Fields marked needs_manual_verification: true must be resolved by the developer before use."
+  },
+
+  "sources": [
+
+    {
+      "id": "cpa_2019",
+      "document_title": "Consumer Protection Act, 2019",
+      "short_name": "CPA 2019",
+      "category": "primary_legislation",
+      "complaint_categories_covered": [
+        "defective_product",
+        "deficiency_of_service",
+        "refund_dispute",
+        "warranty",
+        "misleading_advertisement",
+        "ecommerce"
+      ],
+      "issuing_authority": "Ministry of Law and Justice, Government of India",
+      "gazette_reference": "Act No. 35 of 2019",
+      "publication_date": "2019-08-09",
+      "effective_date": "2020-07-20",
+      "scope_note": "The Act came into force in phases. The first set of provisions commenced on 20 July 2020 under S.O. 2351(E), dated 15 July 2020. The remaining provisions commenced on 24 July 2020 under S.O. 2421(E), dated 23 July 2020. Refer to the relevant commencement notification for provision-specific dates.",
+      "primary_source": {
+        "label": "India Code â€” Official Digital Repository of Indian Legislation",
+        "source_page": "https://www.indiacode.nic.in/indiacode/handle/123456789/16103?view_type=browse",
+        "pdf_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/15256/1/eng201935.pdf",
+        "url_verified_by": "Developer â€” provided in correction on 2026-11-18",
+        "needs_manual_verification": true,
+        "notes": "India Code is maintained by the Department of Legislative Affairs, Ministry of Law and Justice. URL was verified by the developer on 2026-11-18. NOTE (2026-11-23): The indiacode.nic.in server timed out during automated download; the URL may be temporarily unreachable. Download manually from https://www.indiacode.nic.in/indiacode/handle/123456789/16103?view_type=browse if the automated fetch fails."
+      },
+      "fallback_source": {
+        "label": "Department of Consumer Affairs â€” Legislation page",
+        "url": "https://consumeraffairs.gov.in/acts-rules-regulations",
+        "notes": "If the India Code PDF link is unreachable, the Department of Consumer Affairs hosts a copy on this page."
+      },
+      "local_filename": "cpa_2019_consumer_protection_act.pdf",
+      "key_sections_for_rag": [
+        "Section 2(9) â€” Rights of consumers",
+"Section 2(46) â€” Unfair contract definition",
+        "Section 34 â€” Jurisdiction of District Commission",
+        "Section 35 â€” Manner in which complaint shall be made",
+        "Section 36 â€” Procedure on receipt of complaint",
+        "Section 47 â€” Jurisdiction of State Commission",
+        "Section 50 â€” Manner of filing complaints before State Commission",
+        "Section 58 â€” Jurisdiction of National Commission",
+        "Section 61 â€” Manner of filing complaints before National Commission",
+        "Section 86 â€” Establishment of CCPA",
+        "Section 87 to 99 â€” Powers and functions of CCPA",
+        "Section 100 â€” Investigation by CCPA",
+        "Section 21 â€” Unfair contracts",
+        "Section 2(47) â€” Unfair trade practice definition",
+        "Section 2(28) â€” Misleading advertisement definition"
+      ]
+    },
+
+    {
+      "id": "ecommerce_rules_2020",
+      "document_title": "Consumer Protection (E-Commerce) Rules, 2020",
+      "short_name": "E-Commerce Rules 2020",
+      "category": "subordinate_legislation",
+      "complaint_categories_covered": [
+        "ecommerce",
+        "refund_dispute",
+        "defective_product"
+      ],
+      "issuing_authority": "Ministry of Consumer Affairs, Food and Public Distribution, Government of India",
+      "gazette_reference": "G.S.R. 462(E), dated 23 July 2020",
+      "publication_date": "2020-07-23",
+      "effective_date": "2020-07-23",
+      "amendment_note": "These are the original 2020 Rules only. They do not reflect amendments. See ecommerce_rules_2026_amendment for the latest amendment. Always read both together to understand current obligations.",
+      "primary_source": {
+        "label": "Department of Consumer Affairs â€” Acts, Rules and Regulations",
+        "source_page": "https://consumeraffairs.gov.in/acts-rules-regulations/rules",
+        "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20rules_1732703966.pdf",
+        "url_verified_by": "Developer â€” provided in correction on 2026-11-18",
+        "needs_manual_verification": true,
+        "notes": "Official PDF hosted on the Department of Consumer Affairs domain. NOTE (2026-11-23): This URL returned HTTP 404 during automated download. The DCA server uses opaque timestamp-based filenames that may change. Download manually from https://consumeraffairs.gov.in/acts-rules-regulations/rules and save as ecommerce_rules_2020.pdf. The filename segment 1732703966 is a server-generated timestamp â€” cite by official title and gazette reference G.S.R. 462(E)."
+      },
+      "fallback_source": {
+        "label": "India Code â€” Consumer Protection Rules listing",
+        "url": "https://www.indiacode.nic.in/",
+        "notes": "Search for 'Consumer Protection E-Commerce Rules 2020' on India Code as an alternative source."
+      },
+      "local_filename": "ecommerce_rules_2020.pdf",
+      "key_sections_for_rag": [
+        "Rule 2 â€” Definitions (e-commerce entity, inventory model, marketplace model, seller)",
+        "Rule 3 â€” Applicability",
+        "Rule 4 â€” Duties of e-commerce entities",
+        "Rule 5 â€” Liabilities of marketplace e-commerce entities",
+        "Rule 6 â€” Liabilities of inventory e-commerce entities",
+        "Rule 7 â€” Duties of sellers on marketplace",
+        "Rule 8 â€” Grievance officer and mechanism",
+        "Rule 9 â€” Nodal officer",
+        "Rule 10 â€” Prohibition of certain unfair trade practices by e-commerce entities"
+      ]
+    },
+
+    {
+      "id": "ecommerce_rules_2026_amendment",
+      "document_title": "Consumer Protection (E-Commerce) Amendment Rules, 2026",
+      "short_name": "E-Commerce Amendment Rules 2026",
+      "category": "subordinate_legislation_amendment",
+      "complaint_categories_covered": [
+        "ecommerce",
+        "refund_dispute",
+        "defective_product"
+      ],
+      "issuing_authority": "Ministry of Consumer Affairs, Food and Public Distribution, Government of India",
+      "gazette_reference": "G.S.R. 789(E), dated 9 September 2026",
+      "publication_date": "2026-09-09",
+      "effective_date": "2027-01-01",
+      "amendment_note": "This is an amendment to the original Consumer Protection (E-Commerce) Rules, 2020. It modifies specific rules and must be read alongside the 2020 original. The original 2020 Rules remain in force except where expressly amended. Published on 9 September 2026, but comes into force on 1 January 2027. Do not treat it as effective before that date.",
+      "primary_source": {
+        "label": "Department of Consumer Affairs â€” Acts, Rules and Regulations",
+        "source_page": "https://consumeraffairs.gov.in/acts-rules-regulations/rules",
+        "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789128659.pdf",
+        "url_verified_by": "Developer â€” provided in correction on 2026-11-18",
+        "needs_manual_verification": false,
+        "notes": "Official PDF hosted on the Department of Consumer Affairs domain. The filename segment 1789128659 is a server-generated timestamp and is not meaningful for citation purposes â€” cite by official title and gazette reference G.S.R. 789(E). This amendment is not yet in force; effective date is 1 January 2027."
+      },
+      "local_filename": "ecommerce_rules_2026_amendment.pdf",
+      "key_sections_for_rag": [
+        "Amended obligations for e-commerce entities",
+        "Changes to grievance mechanism timelines",
+        "Updated definitions if any",
+        "New compliance requirements"
+      ]
+    },
+
+    {
+      "id": "ecommerce_rules_2021_amendment",
+      "document_title": "Consumer Protection (E-Commerce) (Amendment) Rules, 2021",
+      "short_name": "E-Commerce Amendment Rules 2021",
+      "category": "subordinate_legislation_amendment",
+      "complaint_categories_covered": [
+        "ecommerce",
+        "refund_dispute",
+        "defective_product"
+      ],
+      "issuing_authority": "Department of Consumer Affairs, Government of India",
+      "gazette_reference": "G.S.R. 328(E), dated 17 May 2021",
+      "publication_date": "2021-05-17",
+      "effective_date": "2021-05-17",
+      "amendment_note": "This amends the original Consumer Protection (E-Commerce) Rules, 2020. It must be read alongside the 2020 original. The 2020 Rules remain in force except where expressly amended by this notification.",
+      "primary_source": {
+        "label": "Department of Consumer Affairs â€” Acts, Rules and Regulations",
+        "source_page": "https://consumeraffairs.gov.in/acts-rules-regulations/rules",
+        "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20%28E-Commerce%29%20%28Amendment%29%20Rules%2C%202021_1732704241.pdf",
+        "url_verified_by": "Developer â€” provided on 2026-11-18",
+        "needs_manual_verification": false,
+        "notes": "Official PDF hosted on the Department of Consumer Affairs domain. The filename segment 1732704241 is a server-generated timestamp and is not meaningful for citation purposes â€” cite by official title and gazette reference G.S.R. 328(E). A successful HTTP download does not constitute proof of legal authenticity; always verify the document content against the Official Gazette."
+      },
+      "source_type": "official_pdf",
+      "local_filename": "ecommerce_rules_2021_amendment.pdf",
+      "key_sections_for_rag": [
+        "Amendments to duties of e-commerce entities",
+        "Amendments to seller obligations on marketplace platforms",
+        "Changes introduced by G.S.R. 328(E) relative to the original 2020 Rules"
+      ]
+    },
+
+    {
+      "id": "ccpa_misleading_ads_guidelines_2022",
+      "document_title": "Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements, 2022",
+      "short_name": "CCPA Misleading Ads Guidelines 2022",
+      "category": "regulatory_guideline",
+      "complaint_categories_covered": [
+        "misleading_advertisement"
+      ],
+      "issuing_authority": "Central Consumer Protection Authority (CCPA), Ministry of Consumer Affairs, Food and Public Distribution",
+      "gazette_reference": "To be confirmed from the official Gazette notification â€” the PDF below is the official gazette notification",
+      "publication_date": "2022-06-09",
+      "effective_date": "2022-06-09",
+      "legal_basis": "Issued under Section 18(2)(l) of the Consumer Protection Act, 2019",
+      "primary_source": {
+        "label": "Department of Consumer Affairs â€” Official Gazette Notification PDF",
+        "source_page": "https://consumeraffairs.gov.in/ccpa",
+        "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/CCPA_Notification_1732707665.pdf",
+        "url_verified_by": "Developer â€” provided in correction on 2026-11-18",
+        "needs_manual_verification": false,
+        "notes": "This is the official gazette notification PDF hosted on the Department of Consumer Affairs domain. The URL was verified by the developer. The filename segment 1732707665 is a server-generated timestamp and is not meaningful for citation purposes â€” cite the document by its official title and gazette reference."
+      },
+      "local_filename": "ccpa_misleading_ads_guidelines_2022.pdf",
+      "key_sections_for_rag": [
+        "Guideline 2 â€” Definition of misleading advertisement",
+        "Guideline 3 â€” Conditions for valid advertisement",
+        "Guideline 4 â€” Bait advertisement",
+        "Guideline 5 â€” Surrogate advertisement",
+        "Guideline 6 â€” Free claims",
+        "Guideline 7 â€” Children-directed advertisements",
+        "Guideline 8 â€” Disclaimers in advertisements",
+        "Guideline 9 â€” Duties of manufacturer, service provider, advertiser and advertising agency",
+        "Guideline 13 â€” Duties and liabilities of endorsers"
+      ]
+    },
+
+    {
+      "id": "ccpa_powers_reference",
+      "document_title": "CCPA â€” Establishment, Powers and Functions under Consumer Protection Act, 2019",
+      "short_name": "CCPA Powers Reference",
+      "category": "regulatory_reference",
+      "complaint_categories_covered": [
+        "misleading_advertisement",
+        "defective_product",
+        "unfair_trade_practice"
+      ],
+      "issuing_authority": "Central Consumer Protection Authority (CCPA)",
+      "effective_date": "2020-07-24",
+      "primary_source": {
+        "label": "CCPA Official Website",
+        "source_page": "https://ccpa.gov.in/",
+        "pdf_url": null,
+        "needs_manual_verification": false,
+        "notes": "CCPA does not publish a single standalone PDF for its powers and functions. These provisions appear in Sections 86-100 of the Consumer Protection Act, 2019 (covered by cpa_2019 entry). This entry is provided as a supplementary TXT reference only."
+      },
+      "source_type": "supplementary_txt",
+      "local_filename": "ccpa_powers_and_functions_supplementary.txt",
+      "key_sections_for_rag": [
+        "CCPA establishment under Section 86 of CPA 2019",
+        "Powers to investigate unfair trade practices (Section 100 of CPA 2019)",
+        "Power to recall goods and discontinue services (Section 20 of CPA 2019)",
+        "Filing complaint with CCPA",
+        "Penalties for misleading advertisements (Section 21 of CPA 2019)"
+      ]
+    },
+
+    {
+      "id": "nch_complaint_procedure",
+      "document_title": "National Consumer Helpline â€” Complaint Registration Procedure",
+      "short_name": "NCH Procedure",
+      "category": "consumer_grievance_procedure",
+      "complaint_categories_covered": [
+        "defective_product",
+        "refund_dispute",
+        "warranty",
+        "misleading_advertisement",
+        "ecommerce"
+      ],
+      "issuing_authority": "National Consumer Helpline, Department of Consumer Affairs, Government of India",
+      "primary_source": {
+        "label": "National Consumer Helpline Official Portal",
+        "source_page": "https://consumerhelpline.gov.in/",
+        "pdf_url": null,
+        "needs_manual_verification": false,
+        "notes": "NCH does not publish a standalone downloadable PDF describing its complaint procedure. The portal is JavaScript-rendered and not suitable for automated scraping. This entry is covered by a supplementary TXT reference file created in Stage 2c."
+      },
+      "source_type": "supplementary_txt",
+      "local_filename": "nch_complaint_procedure_supplementary.txt",
+      "key_sections_for_rag": [
+        "Helpline number 1915 (toll-free, available 24x7)",
+        "Online complaint registration at consumerhelpline.gov.in",
+        "INGRAM platform â€” Integrated Grievance Redress Mechanism",
+        "Complaint tracking and status check",
+        "Supported complaint categories",
+        "What information to include in a complaint",
+        "Expected response timelines"
+      ]
+    },
+
+    {
+      "id": "consumer_commission_filing_guide",
+      "document_title": "Consumer Commission Complaint Filing Procedure â€” District, State and National",
+      "short_name": "Commission Filing Guide",
+      "category": "consumer_grievance_procedure",
+      "complaint_categories_covered": [
+        "defective_product",
+        "refund_dispute",
+        "warranty",
+        "misleading_advertisement",
+        "ecommerce"
+      ],
+      "issuing_authority": "Department of Consumer Affairs, Government of India",
+      "primary_source": {
+        "label": "e-Daakhil Portal â€” Official Online Consumer Complaint Filing",
+        "source_page": "https://e-jagriti.gov.in/",
+        "pdf_url": null,
+        "needs_manual_verification": false,
+        "notes": "e-Daakhil is the official online filing portal for consumer commissions, managed by NIC for the Department of Consumer Affairs. The procedural rules are derived from CPA 2019 Sections 34-35, 47-50, 58-61 and the Consumer Protection (Consumer Commission Procedure) Regulations, 2020. Covered by a supplementary TXT reference file."
+      },
+      "source_type": "supplementary_txt",
+      "local_filename": "consumer_commission_filing_guide_supplementary.txt",
+      "key_sections_for_rag": [
+        "District Commission â€” pecuniary jurisdiction up to Rs 50 lakh (Section 34 of CPA 2019)",
+        "State Commission â€” pecuniary jurisdiction Rs 50 lakh to Rs 2 crore (Section 47 of CPA 2019)",
+        "National Commission â€” pecuniary jurisdiction above Rs 2 crore (Section 58 of CPA 2019)",
+        "Limitation period â€” 2 years from cause of action (Section 69 of CPA 2019)",
+        "Court fee schedule",
+        "Documents required for filing",
+        "e-Daakhil online filing portal at e-jagriti.gov.in",
+        "Interim relief and ex parte proceedings",
+        "Mediation under Section 37 of CPA 2019",
+        "Appeal procedure"
+      ]
+    },
+
+    {
+      "id": "consumer_protection_regulations_2020",
+      "document_title": "Consumer Protection (Consumer Commission Procedure) Regulations, 2020",
+      "short_name": "Commission Procedure Regulations 2020",
+      "category": "subordinate_legislation",
+      "complaint_categories_covered": [
+        "defective_product",
+        "refund_dispute",
+        "warranty",
+        "misleading_advertisement",
+        "ecommerce"
+      ],
+      "issuing_authority": "National Consumer Disputes Redressal Commission (NCDRC), Ministry of Consumer Affairs",
+      "gazette_reference": "F. No. A-105/CCPR/NCDRC/2020, dated 24 July 2020",
+      "publication_date": "2020-07-24",
+      "effective_date": "2020-07-24",
+      "scope_note": "These Regulations govern the procedure for filing and hearing complaints at the District Commission, State Commission, and National Commission. They do not replace CPA 2019 â€” they supplement it.",
+      "primary_source": {
+        "label": "Department of Consumer Affairs â€” Acts, Rules and Regulations",
+        "source_page": "https://consumeraffairs.gov.in/acts-rules-regulations/regulations",
+        "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/220667_1732707483.pdf",
+        "url_verified_by": "Developer â€” provided in correction on 2026-11-18",
+        "needs_manual_verification": false,
+        "notes": "Official PDF hosted on the Department of Consumer Affairs domain. The filename segment 220667_1732707483 is a server-generated identifier and is not meaningful for citation purposes â€” cite by official notification reference F. No. A-105/CCPR/NCDRC/2020."
+      },
+      "fallback_source": {
+        "label": "NCDRC Official Website",
+        "url": "https://ncdrc.nic.in/",
+        "notes": "NCDRC may host a copy of these Regulations on its official site."
+      },
+      "local_filename": "commission_procedure_regulations_2020.pdf",
+      "key_sections_for_rag": [
+        "Regulation 4 â€” Filing of complaint",
+        "Regulation 7 â€” Documents to accompany complaint",
+        "Regulation 8 â€” Court fees",
+        "Regulation 10 â€” Service of notice",
+        "Regulation 14 â€” Hearing procedure",
+        "Regulation 20 â€” Mediation referral"
+      ]
+    },
+
+{
+  "id": "ecommerce_rules_2020_corrigendum",
+  "document_title": "Corrigendum to the Consumer Protection (E-Commerce) Rules, 2020",
+  "short_name": "E-Commerce Rules 2020 Corrigendum",
+  "category": "subordinate_legislation_corrigendum",
+  "complaint_categories_covered": [
+    "ecommerce",
+    "refund_dispute",
+    "defective_product"
+  ],
+  "issuing_authority": "Ministry of Consumer Affairs, Food and Public Distribution, Government of India",
+  "gazette_reference": "G.S.R. 488(E), dated 4 August 2020",
+  "publication_date": "2020-08-05",
+  "effective_date": "2020-08-05",
+  "amendment_note": "This corrigendum corrects lettering errors in the original Consumer Protection (E-Commerce) Rules, 2020 notification G.S.R. 462(E). Read it alongside the original 2020 Rules.",
+  "primary_source": {
+    "label": "Department of Consumer Affairs - Official Gazette Corrigendum",
+    "source_page": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+    "needs_manual_verification": false,
+    "notes": "Official Gazette PDF hosted on the Department of Consumer Affairs domain. The corrigendum is dated 4 August 2020 and published in the Gazette on 5 August 2020."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "ecommerce_rules_2020_corrigendum.pdf",
+  "key_sections_for_rag": [
+    "Corrections to lettering in the original E-Commerce Rules, 2020",
+    "G.S.R. 488(E) corrections to G.S.R. 462(E)"
+  ]
+},
+{
+  "id": "consumer_protection_jurisdiction_rules_2021",
+  "document_title": "Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021",
+  "short_name": "Consumer Commission Jurisdiction Rules 2021",
+  "category": "subordinate_legislation",
+  "complaint_categories_covered": [
+    "defective_product",
+    "refund_dispute",
+    "warranty",
+    "misleading_advertisement",
+    "ecommerce"
+  ],
+  "issuing_authority": "Ministry of Consumer Affairs, Food and Public Distribution, Government of India",
+  "gazette_reference": "G.S.R. 912(E), dated 30 December 2021",
+  "publication_date": "2021-12-30",
+  "effective_date": "2021-12-30",
+  "scope_note": "These Rules prescribe pecuniary jurisdiction based on the value paid as consideration for goods or services. District Commission: up to â‚¹50 lakh; State Commission: above â‚¹50 lakh and up to â‚¹2 crore; National Commission: above â‚¹2 crore.",
+  "primary_source": {
+    "label": "Department of Consumer Affairs - Official Gazette Rules",
+    "source_page": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705181.pdf",
+    "needs_manual_verification": false,
+    "notes": "Official Gazette PDF hosted on the Department of Consumer Affairs domain. G.S.R. 912(E), dated 30 December 2021."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "consumer_protection_jurisdiction_rules_2021.pdf",
+  "key_sections_for_rag": [
+    "Rule 3 - Jurisdiction of District Commission",
+    "Rule 4 - Jurisdiction of State Commission",
+    "Rule 5 - Jurisdiction of National Commission"
+  ]
+ },
+ {
+  "id": "sale_of_goods_act_1930",
+  "document_title": "Sale of Goods Act, 1930",
+  "short_name": "Sale of Goods Act 1930",
+  "category": "primary_legislation",
+  "complaint_categories_covered": [
+   "defective_product",
+   "refund_dispute",
+   "warranty"
+  ],
+  "issuing_authority": "Government of India",
+  "gazette_reference": "Act No. 3 of 1930",
+  "publication_date": "1930-03-15",
+  "effective_date": "1930-07-01",
+  "primary_source": {
+   "label": "India Code - Official Digital Repository of Indian Legislation",
+   "source_page": "https://www.indiacode.nic.in/",
+   "pdf_url": null,
+   "needs_manual_verification": true,
+   "notes": "Local PDF title and contents identify the Sale of Goods Act, 1930. The exact India Code document page for this downloaded copy has not yet been confirmed."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "a1930-03.pdf",
+  "key_sections_for_rag": [
+   "Sections 12-17 - Conditions and warranties",
+   "Sections 31-44 - Duties of seller and buyer",
+   "Sections 55-61 - Remedies for breach"
+  ]
+ },
+ {
+  "id": "ccpa_marketplace_seller_information_advisory_2021",
+  "document_title": "CCPA Advisory on Displaying Seller Information by Marketplace E-Commerce Entities, 2021",
+  "short_name": "CCPA Marketplace Seller Information Advisory 2021",
+  "category": "regulatory_guidance",
+  "complaint_categories_covered": [
+   "ecommerce",
+   "defective_product",
+   "refund_dispute"
+  ],
+  "issuing_authority": "Central Consumer Protection Authority, Department of Consumer Affairs, Government of India",
+  "gazette_reference": "F. No. J-25/59/2021-CCPA, dated 1 October 2021",
+  "publication_date": "2021-10-01",
+  "effective_date": "2021-10-01",
+  "primary_source": {
+   "label": "Central Consumer Protection Authority - Official Guidelines and Advisories",
+   "source_page": "https://ccpa.doca.gov.in/guidelines",
+   "pdf_url": "https://ccpa.doca.gov.in/files/Advisory-2.pdf",
+   "needs_manual_verification": false,
+   "notes": "Office memorandum and advisory dated 1 October 2021 concerning seller information displayed by marketplace e-commerce entities."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "Advisory-2.pdf",
+  "key_sections_for_rag": [
+   "Seller information displayed on marketplace e-commerce platforms",
+   "Consumer Protection (E-Commerce) Rules, 2020 compliance"
+  ]
+ },
+ {
+  "id": "legal_metrology_packaged_commodities_rules_2011",
+  "document_title": "Legal Metrology (Packaged Commodities) Rules, 2011 - consolidated with amendments",
+  "short_name": "Legal Metrology Packaged Commodities Rules",
+  "category": "subordinate_legislation",
+  "complaint_categories_covered": [
+   "defective_product",
+   "misleading_advertisement",
+   "refund_dispute"
+  ],
+  "issuing_authority": "Department of Consumer Affairs, Government of India",
+  "gazette_reference": "G.S.R. 202(E), dated 7 March 2011; local copy includes amendments",
+  "publication_date": "2011-03-07",
+  "effective_date": "2011-04-01",
+  "primary_source": {
+   "label": "Department of Consumer Affairs - Legal Metrology Rules",
+   "source_page": "https://consumeraffairs.gov.in/acts-rules-regulations/rules",
+   "pdf_url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/Book_on_Legal_Metrology_Packaged_Commodities_Rules,2011_with_all_amendments_whatsnews.pdf",
+   "needs_manual_verification": false,
+   "notes": "Consolidated copy of the 2011 Rules and subsequent amendments. Verify the applicable amendment and commencement date for the relevant dispute."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "Book_on_Legal_Metrology_Packaged_Commodities_Rules,2011_with_all_amendments_whatsnews.pdf",
+  "key_sections_for_rag": [
+   "Rule 6 - Declarations on packaged commodities",
+   "Rules 7-10 - Display and placement of declarations",
+   "Rules 18-21 - Retail sale and price declarations"
+  ]
+ },
+ {
+  "id": "consumer_commission_and_general_rules_2020",
+  "document_title": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020 and Consumer Protection (General) Rules, 2020",
+  "short_name": "Consumer Commission and General Rules 2020",
+  "category": "subordinate_legislation",
+  "complaint_categories_covered": [
+   "defective_product",
+   "refund_dispute",
+   "warranty"
+  ],
+  "issuing_authority": "Ministry of Consumer Affairs, Food and Public Distribution, Government of India",
+  "gazette_reference": "G.S.R. 448(E) and G.S.R. 449(E), dated 15 July 2020",
+  "publication_date": "2020-07-15",
+  "effective_date": "2020-07-20",
+  "primary_source": {
+   "label": "West Bengal Department of Consumer Affairs - Acts and Rules",
+   "source_page": "https://www.wbconsumers.gov.in/HtmlPages/con_Actrules.aspx",
+   "pdf_url": "https://www.wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/The%20Consumer%20Protection%20%28Consumer%20Disputes%20Redressal%20Commissions%29%20Rules%2C%202020%20%26%20The%20Consumer%20Protection%20%28General%29%20Rules%2C%202020.pdf",
+   "needs_manual_verification": false,
+   "notes": "Combined PDF containing the two central rules listed in its title."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "The Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020 & The Consumer Protection (General) Rules, 2020.pdf",
+  "key_sections_for_rag": [
+   "Consumer Disputes Redressal Commission procedure and fees",
+   "Consumer Protection (General) Rules, 2020"
+  ]
+ },
+ {
+  "id": "consumer_mediation_rules_2020",
+  "document_title": "Consumer Protection (Mediation) Rules, 2020",
+  "short_name": "Consumer Mediation Rules 2020",
+  "category": "subordinate_legislation",
+  "complaint_categories_covered": [
+   "refund_dispute",
+   "deficiency_of_service"
+  ],
+  "issuing_authority": "Ministry of Consumer Affairs, Food and Public Distribution, Government of India",
+  "gazette_reference": "G.S.R. 450(E), dated 15 July 2020",
+  "publication_date": "2020-07-15",
+  "effective_date": "2020-07-20",
+  "primary_source": {
+   "label": "Department of Consumer Affairs - Acts, Rules and Regulations",
+   "source_page": "https://consumeraffairs.gov.in/acts-rules-regulations/rules",
+   "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/Mediation%20Rules_1732703912.pdf",
+   "needs_manual_verification": false,
+   "notes": "Official Gazette rules. This searchable copy is preferred over an alternate downloaded scan with the same title."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "Mediation Rules_1732703912.pdf",
+  "key_sections_for_rag": [
+   "Referral of consumer disputes to mediation",
+   "Mediation cells and mediator procedure"
+  ]
+ },
+ {
+  "id": "ccpa_service_charge_guidelines_2022",
+  "document_title": "Guidelines to Prevent Unfair Trade Practices and Protect Consumer Interest with Regard to Levy of Service Charge in Hotels and Restaurants, 2022",
+  "short_name": "CCPA Service Charge Guidelines 2022",
+  "category": "regulatory_guidance",
+  "complaint_categories_covered": [
+   "unfair_trade_practice",
+   "refund_dispute"
+  ],
+  "issuing_authority": "Central Consumer Protection Authority, Government of India",
+  "gazette_reference": "F. No. J-25/57/2022-CCPA, dated 4 July 2022",
+  "publication_date": "2022-07-04",
+  "effective_date": "2022-07-04",
+  "scope_note": "Dated CCPA guidance. Check for later court orders or regulatory changes before relying on it for a current dispute.",
+  "primary_source": {
+   "label": "Central Consumer Protection Authority - Official Guidelines and Advisories",
+   "source_page": "https://ccpa.doca.gov.in/guidelines",
+   "pdf_url": null,
+   "needs_manual_verification": true,
+   "notes": "The downloaded PDF identifies the CCPA and memorandum number on its first page; the exact official download URL has not been confirmed."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "guidelines-to-prevent.pdf",
+  "key_sections_for_rag": [
+   "Service charge in hotels and restaurants",
+   "Consumer objections and complaint channels"
+  ]
+ },
+ {
+  "id": "ccpa_dark_patterns_guidelines_2023",
+  "document_title": "Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+  "short_name": "CCPA Dark Patterns Guidelines 2023",
+  "category": "regulatory_guideline",
+  "complaint_categories_covered": [
+   "ecommerce",
+   "misleading_advertisement",
+   "unfair_trade_practice"
+  ],
+  "issuing_authority": "Central Consumer Protection Authority, Government of India",
+  "gazette_reference": "Notification dated 30 November 2023",
+  "publication_date": "2023-11-30",
+  "effective_date": "2023-11-30",
+  "primary_source": {
+   "label": "Department of Consumer Affairs - Official Guidelines and Regulations",
+   "source_page": "https://consumeraffairs.gov.in/ccpa",
+   "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/The%20Guidelines%20for%20Prevention%20and%20Regulation%20of%20Dark%20Patterns%2C%202023_1732707717.pdf",
+   "needs_manual_verification": false,
+   "notes": "Official notification copy. A separate third-party commentary PDF in data/raw is not included in the knowledge base."
+  },
+  "source_type": "official_pdf",
+  "local_filename": "The Guidelines for Prevention and Regulation of Dark Patterns, 2023_1732707717.pdf",
+  "key_sections_for_rag": [
+   "Definitions and scope of dark patterns",
+   "Prohibited dark-pattern practices",
+   "Duties of platforms and sellers"
+  ]
+ }
+],
+
+"summary": {
+ "total_sources": 18,
+  "pdf_sources_to_fetch": [
+    "cpa_2019",
+    "ecommerce_rules_2020",
+    "ecommerce_rules_2021_amendment",
+    "ecommerce_rules_2026_amendment",
+    "ccpa_misleading_ads_guidelines_2022",
+    "consumer_protection_regulations_2020",
+    "ecommerce_rules_2020_corrigendum",
+    "consumer_protection_jurisdiction_rules_2021",
+    "ccpa_marketplace_seller_information_advisory_2021",
+    "legal_metrology_packaged_commodities_rules_2011",
+    "consumer_commission_and_general_rules_2020",
+    "consumer_mediation_rules_2020",
+    "ccpa_dark_patterns_guidelines_2023"
+  ],
+    "pdf_sources_pending_manual_url_verification": [
+      "sale_of_goods_act_1930",
+      "ccpa_service_charge_guidelines_2022"
+    ],
+    "supplementary_txt_required": [
+      "ccpa_powers_reference",
+      "nch_complaint_procedure",
+      "consumer_commission_filing_guide"
+    ],
+    "complaint_categories_covered": {
+      "defective_product": ["cpa_2019", "ecommerce_rules_2020", "sale_of_goods_act_1930", "legal_metrology_packaged_commodities_rules_2011", "nch_complaint_procedure", "consumer_commission_filing_guide"],
+      "refund_dispute": ["cpa_2019", "ecommerce_rules_2020", "sale_of_goods_act_1930", "consumer_mediation_rules_2020", "nch_complaint_procedure", "consumer_commission_filing_guide"],
+      "warranty": ["cpa_2019", "sale_of_goods_act_1930", "nch_complaint_procedure", "consumer_commission_filing_guide"],
+      "misleading_advertisement": ["cpa_2019", "ccpa_misleading_ads_guidelines_2022", "ccpa_dark_patterns_guidelines_2023", "ccpa_powers_reference", "nch_complaint_procedure"],
+      "ecommerce": ["cpa_2019", "ecommerce_rules_2020", "ecommerce_rules_2021_amendment", "ecommerce_rules_2026_amendment", "ccpa_marketplace_seller_information_advisory_2021", "ccpa_dark_patterns_guidelines_2023", "nch_complaint_procedure", "consumer_commission_filing_guide"],
+      "unfair_trade_practice": ["ccpa_service_charge_guidelines_2022", "ccpa_dark_patterns_guidelines_2023"]
+    }
+  }
+}
+
+

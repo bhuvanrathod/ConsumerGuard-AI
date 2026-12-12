@@ -1,0 +1,46 @@
+[client]
+# Hide developer-only toolbar items; the settings menu stays available.
+toolbarMode = "viewer"
+showErrorDetails = false
+
+[server]
+address = "localhost"
+maxUploadSize = 20
+# Do not stop first-time users at a terminal email prompt.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1D4ED8"
+font = "sans-serif"
+baseRadius = "8px"
+buttonRadius = "8px"
+baseFontSize = 15
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FB"
+textColor = "#0F1B33"
+borderColor = "#DCE3EF"
+linkColor = "#1D4ED8"
+
+[theme.light.sidebar]
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EAF0FA"
+
+[theme.dark]
+# A lighter step of the brand blue keeps contrast readable on navy.
+primaryColor = "#3366E0"
+backgroundColor = "#0B1326"
+secondaryBackgroundColor = "#14203A"
+textColor = "#E4EAF6"
+borderColor = "#26365A"
+linkColor = "#9DBBFF"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F1A33"
+secondaryBackgroundColor = "#1A2949"

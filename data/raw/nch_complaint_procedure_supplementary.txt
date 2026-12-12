@@ -1,0 +1,170 @@
+﻿SUPPLEMENTARY REFERENCE DOCUMENT
+==================================
+Document Title : National Consumer Helpline â€” Complaint Registration Procedure
+Prepared for   : ConsumerGuard AI Knowledge Base
+Source Type    : Supplementary TXT reference (NOT an official government document)
+Based On       : National Consumer Helpline official portal: https://consumerhelpline.gov.in/
+                 Department of Consumer Affairs: https://consumeraffairs.gov.in/
+                 INGRAM platform information published by Department of Consumer Affairs
+Official Body  : National Consumer Helpline (NCH)
+                 Department of Consumer Affairs, Ministry of Consumer Affairs,
+                 Food and Public Distribution, Government of India
+Date Prepared  : 2026-11-18
+
+DISCLAIMER
+----------
+This document is a structured reference summary prepared to assist the RAG
+knowledge base. It is NOT an official government document. All procedural
+information is based on the publicly available NCH portal at
+https://consumerhelpline.gov.in/ and official Department of Consumer Affairs
+communications. The NCH portal is JavaScript-rendered and does not publish a
+standalone downloadable procedure PDF. Users should visit the official portal
+directly for the most current information. This document does not constitute
+legal advice.
+
+==================================
+PART 1 â€” WHAT IS THE NATIONAL CONSUMER HELPLINE
+==================================
+
+The National Consumer Helpline (NCH) is a government-run service operated by
+the Department of Consumer Affairs, Ministry of Consumer Affairs, Food and
+Public Distribution, Government of India.
+
+It provides consumers with a first point of contact to register grievances
+against traders, manufacturers, service providers, and e-commerce entities
+before formal legal proceedings become necessary.
+
+The NCH operates through the INGRAM platform:
+  INGRAM = Integrated Grievance Redress Mechanism
+
+The INGRAM platform connects the consumer's complaint to the concerned company
+or regulator directly and monitors resolution.
+
+==================================
+PART 2 â€” CONTACT DETAILS AND CHANNELS
+==================================
+
+Helpline Number : 1915 (toll-free, available 24 hours a day, 7 days a week)
+Online Portal   : https://consumerhelpline.gov.in/
+                  (complaints can be registered online after creating a free account)
+SMS             : Send "HELLO" to 8800001915 to get a callback
+WhatsApp        : 8800001915
+
+The NCH supports complaints in multiple Indian languages in addition to English.
+
+==================================
+PART 3 â€” WHO CAN FILE A COMPLAINT
+==================================
+
+Any individual consumer who has purchased goods or hired services for personal
+use and has a grievance against:
+- A manufacturer or brand
+- An e-commerce platform (Flipkart, Amazon, Meesho, etc.)
+- A service provider (telecom, insurance, banking, airlines, etc.)
+- A trader or retailer
+- Any entity that has caused a consumer loss through defective goods, deficient
+  service, unfair trade practice, misleading advertisement, or refund refusal
+
+NCH does NOT handle:
+- Disputes between businesses (B2B)
+- Matters already pending before a Consumer Commission or court
+- Criminal complaints (those go to the police)
+- Employment or labour disputes
+
+==================================
+PART 4 â€” HOW TO FILE A COMPLAINT ONLINE
+==================================
+
+Step 1: Visit https://consumerhelpline.gov.in/
+Step 2: Register a free account using your mobile number and email address.
+Step 3: Click "Register a Complaint" and fill in:
+  - Your personal details (name, address, contact)
+  - The name and address of the company or trader complained against
+  - The category of complaint (product, service, e-commerce, etc.)
+  - A description of the problem in your own words
+  - The relief you are seeking (refund, replacement, compensation, etc.)
+  - Any order/transaction/invoice number
+Step 4: Upload supporting documents (invoice, screenshots, emails, etc.)
+Step 5: Submit. You will receive a complaint registration number (docket number).
+
+After submission:
+- The complaint is forwarded to the concerned company through INGRAM.
+- The company is expected to respond and attempt resolution within a defined
+  period (typically 30 days, though this varies by sector).
+- You can track your complaint status online using your docket number.
+- If the company does not respond or the resolution is unsatisfactory, you
+  can escalate the complaint.
+
+==================================
+PART 5 â€” WHAT INFORMATION TO INCLUDE
+==================================
+
+For the best chance of resolution, include:
+- Invoice or bill of purchase (date, amount, seller name)
+- Order confirmation number (for e-commerce purchases)
+- Screenshots of product listing, description, or advertisement
+- Photographs showing defect or damage
+- Copies of all written communication with the seller or company
+  (emails, chat screenshots, written complaints)
+- Warranty card or warranty terms (for warranty claims)
+- Any rejection letter or resolution offered by the company
+- Bank or payment transaction records if a refund is disputed
+
+==================================
+PART 6 â€” CATEGORIES OF COMPLAINTS HANDLED
+==================================
+
+The NCH handles complaints across a wide range of sectors, including:
+- E-commerce (product not delivered, wrong item, return/refund refused)
+- Banking and insurance
+- Telecom and internet services
+- Consumer durables and electronics
+- Automobiles
+- Food and packaged products
+- Pharmaceuticals and medical devices
+- Real estate
+- Airlines and travel
+- Electricity and utilities
+- Education and coaching
+
+==================================
+PART 7 â€” ESCALATION FROM NCH
+==================================
+
+If the NCH process does not result in a satisfactory resolution:
+
+Option A â€” Consumer Commission (formal legal route):
+  File a complaint before the appropriate Consumer Commission based on the
+  value of goods or services and compensation claimed:
+  - Up to Rs 50 lakh        â†’ District Consumer Disputes Redressal Commission
+  - Rs 50 lakh to Rs 2 crore â†’ State Consumer Disputes Redressal Commission
+  - Above Rs 2 crore        â†’ National Consumer Disputes Redressal Commission (NCDRC)
+  Online filing: https://e-jagriti.gov.in/
+
+Option B â€” Sector-specific regulators:
+  - Banking and credit: Reserve Bank of India (RBI) Banking Ombudsman
+  - Insurance: IRDAI Bima Bharosa helpline
+  - Telecom: TRAI / telecom operator's appellate authority
+  - Airlines: DGCA
+
+Option C â€” CCPA (Central Consumer Protection Authority):
+  For systemic unfair trade practices or misleading advertisements affecting
+  consumers as a class, file with CCPA at https://ccpa.gov.in/
+
+==================================
+PART 8 â€” INGRAM PLATFORM INTEGRATION
+==================================
+
+INGRAM (Integrated Grievance Redress Mechanism) is the backend platform that
+powers the NCH. It connects:
+- Consumers (who register complaints)
+- Companies (who receive and respond to complaints)
+- Regulators (who monitor resolution rates and systemic issues)
+
+Companies that are registered on INGRAM are expected to respond to consumer
+complaints within stipulated timelines. The platform provides a convergence
+point for consumer grievances across multiple sectors and regulatory bodies.
+
+Companies with high complaint volumes or low resolution rates are monitored
+by the Department of Consumer Affairs through INGRAM data.
+

@@ -1,0 +1,74 @@
+{
+  "ecommerce_rules_2026_amendment": {
+    "source_id": "ecommerce_rules_2026_amendment",
+    "document_title": "Consumer Protection (E-Commerce) Amendment Rules, 2026",
+    "local_filename": "ecommerce_rules_2026_amendment.pdf",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789128659.pdf",
+    "retrieval_timestamp": "2026-11-22T21:38:28.817381+00:00",
+    "hash": "78b0b8de1b6c0e9c8b9c639e4b2bc17ec65abcb807b34690529129e2a3014ab3",
+    "file_size_bytes": null,
+    "status": "skipped_unchanged",
+    "effective_date": "2027-01-01",
+    "gazette_reference": "G.S.R. 789(E), dated 9 September 2026"
+  },
+  "ecommerce_rules_2021_amendment": {
+    "source_id": "ecommerce_rules_2021_amendment",
+    "document_title": "Consumer Protection (E-Commerce) (Amendment) Rules, 2021",
+    "local_filename": "ecommerce_rules_2021_amendment.pdf",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20%28E-Commerce%29%20%28Amendment%29%20Rules%2C%202021_1732704241.pdf",
+    "retrieval_timestamp": "2026-11-22T21:38:28.817381+00:00",
+    "hash": "a7db1f7a8c900e0bc9c7fcb1f2921130ff85e6fac517fb5222efcf76cf559654",
+    "file_size_bytes": null,
+    "status": "skipped_unchanged",
+    "effective_date": "2021-05-17",
+    "gazette_reference": "G.S.R. 328(E), dated 17 May 2021"
+  },
+  "ccpa_misleading_ads_guidelines_2022": {
+    "source_id": "ccpa_misleading_ads_guidelines_2022",
+    "document_title": "Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements, 2022",
+    "local_filename": "ccpa_misleading_ads_guidelines_2022.pdf",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/CCPA_Notification_1732707665.pdf",
+    "retrieval_timestamp": "2026-11-22T21:38:28.817381+00:00",
+    "hash": "d97e8ab663ebdab8b3e2139465013da14f65dead4fa3e3aa8023df8617fe32f1",
+    "file_size_bytes": null,
+    "status": "skipped_unchanged",
+    "effective_date": "2022-06-09",
+    "gazette_reference": "To be confirmed from the official Gazette notification — the PDF below is the official gazette notification"
+  },
+  "consumer_protection_regulations_2020": {
+    "source_id": "consumer_protection_regulations_2020",
+    "document_title": "Consumer Protection (Consumer Commission Procedure) Regulations, 2020",
+    "local_filename": "commission_procedure_regulations_2020.pdf",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/220667_1732707483.pdf",
+    "retrieval_timestamp": "2026-11-22T21:38:28.817381+00:00",
+    "hash": "07eb8fd33f2b165e9d768476f30641dda84590546206c9c1a426ca00a6467a89",
+    "file_size_bytes": null,
+    "status": "skipped_unchanged",
+    "effective_date": "2020-07-24",
+    "gazette_reference": "F. No. A-105/CCPR/NCDRC/2020, dated 24 July 2020"
+  },
+  "ecommerce_rules_2020_corrigendum": {
+    "source_id": "ecommerce_rules_2020_corrigendum",
+    "document_title": "Corrigendum to the Consumer Protection (E-Commerce) Rules, 2020",
+    "local_filename": "ecommerce_rules_2020_corrigendum.pdf",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+    "retrieval_timestamp": "2026-11-22T21:38:28.817381+00:00",
+    "hash": "47f56d66c0df51a58694acb8b2833714bd65a85bd781161535708dfa59fb2086",
+    "file_size_bytes": 789211,
+    "status": "downloaded",
+    "effective_date": "2020-08-05",
+    "gazette_reference": "G.S.R. 488(E), dated 4 August 2020"
+  },
+  "consumer_protection_jurisdiction_rules_2021": {
+    "source_id": "consumer_protection_jurisdiction_rules_2021",
+    "document_title": "Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021",
+    "local_filename": "consumer_protection_jurisdiction_rules_2021.pdf",
+    "pdf_url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705181.pdf",
+    "retrieval_timestamp": "2026-11-22T21:38:28.817381+00:00",
+    "hash": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+    "file_size_bytes": 1182260,
+    "status": "downloaded",
+    "effective_date": "2021-12-30",
+    "gazette_reference": "G.S.R. 912(E), dated 30 December 2021"
+  }
+}

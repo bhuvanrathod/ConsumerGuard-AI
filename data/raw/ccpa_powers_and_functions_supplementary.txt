@@ -1,0 +1,173 @@
+SUPPLEMENTARY REFERENCE DOCUMENT
+==================================
+Document Title : CCPA — Establishment, Powers and Functions
+Prepared for   : ConsumerGuard AI Knowledge Base
+Source Type    : Supplementary TXT reference (NOT an official government document)
+Based On       : Consumer Protection Act, 2019 (Act No. 35 of 2019)
+                 Sections 86 to 100 — available at:
+                 https://www.indiacode.nic.in/indiacode/handle/123456789/16103
+Official Body  : Central Consumer Protection Authority (CCPA)
+                 Website: https://ccpa.gov.in/
+                 Under: Ministry of Consumer Affairs, Food and Public Distribution
+Date Prepared  : 2026-11-18
+
+DISCLAIMER
+----------
+This document is a structured reference summary prepared to assist the RAG
+knowledge base. It is NOT the official text of the Consumer Protection Act, 2019
+or any government notification. All section references below are to the
+Consumer Protection Act, 2019 (Act No. 35 of 2019). Users must consult the
+official text for complete and authoritative provisions. This document does not
+constitute legal advice.
+
+==================================
+PART 1 — ESTABLISHMENT OF THE CCPA
+==================================
+
+Source: Section 86, Consumer Protection Act, 2019
+
+The Central Consumer Protection Authority (CCPA) was established by the
+Central Government under Section 86 of the Consumer Protection Act, 2019.
+The CCPA is a regulatory authority at the national level.
+
+Its principal objectives are:
+- To promote, protect and enforce the rights of consumers as a class.
+- To prevent unfair trade practices.
+- To prevent misleading advertisements.
+- To ensure no person engages in activities prejudicial to the rights and
+  interests of consumers.
+
+The CCPA consists of a Chief Commissioner and such number of other
+Commissioners as the Central Government thinks fit (Section 86).
+
+=========================================
+PART 2 — POWERS AND FUNCTIONS OF THE CCPA
+=========================================
+
+Source: Sections 87 to 99, Consumer Protection Act, 2019
+
+The CCPA has the following powers and functions under Chapter IV of CPA 2019:
+
+2.1 Inquiry and Investigation (Section 87)
+- The CCPA may inquire or cause an inquiry or investigation to be made into
+  violations of the rights of consumers or unfair trade practices or
+  misleading advertisements, either suo motu or on a complaint received or
+  on a reference made by the Central or State Government.
+
+2.2 Refer Matters to Other Authorities (Section 87)
+- After inquiry, the CCPA may refer the matter to the concerned regulator
+  or authority for further action where appropriate.
+
+2.3 Recall of Goods and Discontinuation of Services (Section 20)
+- Where the CCPA is satisfied that goods are unsafe, defective or
+  substandard, or a service is deficient or hazardous, it may issue a
+  direction to the concerned trader or manufacturer or service provider to:
+  (a) recall goods from the market;
+  (b) refund the price paid for the goods or service;
+  (c) discontinue the practice of selling or offering such goods or service.
+
+2.4 Misleading Advertisements — Penalty (Section 21)
+- If the CCPA is satisfied that an advertisement is false or misleading and
+  is prejudicial to the interests of any consumer or is in contravention
+  of consumer rights, it may impose a penalty on the manufacturer or
+  endorser:
+  - First offence: penalty up to Rs 10 lakh.
+  - Subsequent offence: penalty up to Rs 50 lakh.
+- The CCPA may also prohibit the endorser of a misleading advertisement
+  from making endorsements for a period of up to 1 year.
+  For subsequent contravention: up to 3 years.
+
+2.5 Unfair Trade Practices (Section 88)
+- The CCPA has the power to inquire into complaints relating to unfair
+  trade practices as defined in Section 2(47) of the Act.
+
+2.6 Power to Issue Safety Notices (Section 89)
+- The CCPA may issue safety notices to alert consumers against unsafe or
+  hazardous goods and services.
+
+2.7 Power to Issue Directions (Section 90)
+- The CCPA may issue directions to any person, trader, manufacturer,
+  endorser, advertiser, publisher or regulatory body to comply with its
+  orders and directives under CPA 2019.
+
+2.8 Search and Seizure (Section 91)
+- The Chief Commissioner or any Commissioner authorised in this behalf may,
+  if satisfied that a contravention has been made, conduct or authorise
+  a search and seizure of premises and records related to the contravention.
+
+==================================
+PART 3 — HOW TO FILE A COMPLAINT WITH CCPA
+==================================
+
+Source: CCPA official website (https://ccpa.gov.in/) and Section 87, CPA 2019
+
+Who can file:
+- Any consumer whose rights have been violated.
+- Any consumer advocacy group or registered consumer organisation.
+- The Central Government or State Government.
+- The CCPA itself can take suo motu cognisance.
+
+How to file:
+- Online: Visit https://ccpa.gov.in/ and use the complaint submission portal.
+- National Consumer Helpline: Call 1915 (toll-free) — complaints are routed
+  to CCPA where the matter falls within CCPA jurisdiction.
+
+What to include in a CCPA complaint:
+- Full name and contact details of the complainant.
+- Name and address of the trader, manufacturer, or advertiser complained against.
+- Description of the unfair trade practice or misleading advertisement.
+- Evidence: copies of the advertisement, bill, warranty card, photographs,
+  communication records, or any other supporting documents.
+- Statement of relief or action sought.
+
+Jurisdiction:
+- CCPA handles complaints affecting consumers as a class (systemic issues,
+  misleading ads, unsafe goods at a broad level).
+- For individual disputes about refunds or defective products, the appropriate
+  forum is the Consumer Commission (District, State, or National) or the
+  National Consumer Helpline (NCH).
+
+=====================================
+PART 4 — KEY DEFINITIONS (Section 2, CPA 2019)
+=====================================
+
+Source: Section 2, Consumer Protection Act, 2019
+
+Unfair Trade Practice [Section 2(47)]:
+A trade practice that uses unfair methods or deceptive practices to promote
+the sale, use or supply of goods or services. Includes:
+- False representation of quality, quantity, standard, grade or composition.
+- False representation that goods are new when they are second-hand or
+  reconditioned.
+- Materially misleading representations about price.
+- Giving false or misleading facts disparaging the goods of a competitor.
+
+Misleading Advertisement [Section 2(28)]:
+An advertisement that:
+- Falsely describes a product or service; or
+- Gives a false guarantee to, or is likely to mislead consumers; or
+- Conveys an express or implied representation which, if made by the trader
+  would constitute an unfair trade practice; or
+- Deliberately conceals important information.
+
+Defect [Section 2(10)]:
+Any fault, imperfection or shortcoming in the quality, quantity, potency,
+purity or standard which is required to be maintained by or under any law;
+or as is claimed by the trader in any manner whatsoever in relation to goods.
+
+Deficiency [Section 2(11)]:
+Any fault, imperfection, shortcoming or inadequacy in the quality, nature
+and manner of performance which is required to be maintained by or under any
+law or has been undertaken to be performed by a person in pursuance of a
+contract or otherwise in relation to any service.
+
+Consumer [Section 2(7)]:
+A person who buys goods for a consideration and includes any user of such
+goods, and a person who hires or avails services for a consideration, but
+does not include a person who obtains goods for resale or for any
+commercial purpose.
+
+NOTE: The above summaries are condensed from the official statutory text.
+For complete definitions, refer to Section 2 of the Consumer Protection
+Act, 2019 available at:
+https://www.indiacode.nic.in/indiacode/bitstream/123456789/15256/1/eng201935.pdf
